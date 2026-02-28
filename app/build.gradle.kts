@@ -22,7 +22,7 @@ android {
 
     defaultConfig {
         applicationId = "com.phlox.tvwebbrowser"
-        minSdk = 24
+        minSdk = 23
         targetSdk = 34
         versionCode = 61
         versionName = "2.0.1"
@@ -144,7 +144,7 @@ dependencies {
     //val geckoViewChannel = "beta"
     //val geckoViewVersion = "112.0.20230330182947"
     //implementation("org.mozilla.geckoview:geckoview-$geckoViewChannel:$geckoViewVersion")
-    val geckoViewVersion = "121.0.20240108143603"
+    val geckoViewVersion = "112.0.20230406114409"
     implementation("org.mozilla.geckoview:geckoview:$geckoViewVersion")
 
     //"debugImplementation"("com.squareup.leakcanary:leakcanary-android:2.7")
